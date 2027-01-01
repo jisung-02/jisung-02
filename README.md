@@ -113,10 +113,17 @@
 | :--- | :--- |
 | [CVE-2026-84429](https://www.djangoproject.com/weblog/2026/oct/06/security-releases/#cve-2026-84429-potential-denial-of-service-vulnerability-in-http-header-parsing) | HTTP 헤더 파싱의 이차 시간 복잡도에 의한 서비스 거부(DoS) |
 
-**Django REST Framework · 공동 발견 1건**
+**Spring AI · 취약점 제보 1건**
 
 | Advisory | 내용 |
 | :--- | :--- |
+| [CVE-2026-59340](https://spring.io/security/cve-2026-59340/) | PDF 리더(PagePdfDocumentReader·ParagraphPdfDocumentReader)의 페이지 단위 누적 메모리 할당 미제한에 의한 OOM 서비스 거부(DoS) |
+
+**Django REST Framework · 취약점 제보 2건**
+
+| Advisory | 내용 |
+| :--- | :--- |
+| [CVE-2026-114138](https://github.com/encode/django-rest-framework/security/advisories/GHSA-33wh-fxxf-88vv) | 따옴표로 감싼 대용량 파라미터가 담긴 Accept 헤더의 반복 파싱에 의한 CPU 고갈 및 서비스 거부(DoS) |
 | [CVE-2026-114136](https://github.com/encode/django-rest-framework/security/advisories/GHSA-3547-9m27-7rxg) | JSONParser의 charset 처리에서 압축 코덱을 통한 메모리 증폭 및 서비스 거부(DoS) · 공동 발견자 |
 
 **Ash Framework · 취약점 제보 3건**
@@ -126,6 +133,18 @@
 | [CVE-2026-67579](https://github.com/ash-project/ash/security/advisories/GHSA-3gq3-9xm3-c8v3) | 키셋 커서의 필터 표현식 주입 — 데이터 계층에 따라 SQL 인젝션 또는 코드 실행 |
 | [CVE-2026-69659](https://github.com/ash-project/ash/security/advisories/GHSA-j35q-v8h8-7mwq) | 키셋 커서 역직렬화에 의한 메모리 고갈 |
 | [CVE-2026-70395](https://github.com/ash-project/ash/security/advisories/GHSA-vvp6-3wv6-833j) | 관계 조회 조건 주입에 의한 비밀 조회 키 노출 |
+
+**MCP Python SDK · 공동 발견 1건**
+
+| Advisory | 내용 |
+| :--- | :--- |
+| [CVE-2026-59951](https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-84m7-p3x7-pcfv) | Streamable HTTP 세션이 회수되지 않고 누적되어 발생하는 자원 고갈 · 공동 발견자 |
+
+**Gitea · 공동 발견 1건**
+
+| Advisory | 내용 |
+| :--- | :--- |
+| [CVE-2026-117677](https://github.com/go-gitea/gitea/security/advisories/GHSA-r6mh-qg79-rqj2) | Helm 차트 업로드의 압축 해제 크기 미제한에 의한 서비스 거부(DoS) · 공동 발견자 |
 
 **Pertineo · 취약점 발견 및 개선 제안**
 
